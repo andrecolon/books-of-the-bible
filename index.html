@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Books and Scrolls to the 4th Century</title>
+  <link rel="stylesheet" href="./bob.css" />
+</head>
+<body>
+  <header>
+    <h1>Books and Scrolls up to the 4th Century: Canon, Date, Authorship, Acceptance</h1>
+    <p class="note">
+      Includes: Tanakh, New Testament, Deuterocanon/Apocrypha, Jewish/Christian pseudepigrapha, major Dead Sea Scrolls compositions,
+      and a large Nag Hammadi set.
+    </p>
+
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search titles or keywords" autocomplete="off" />
+      <select id="category">
+        <option value="all">All categories</option>
+      </select>
+      <select id="sort">
+        <option value="date">Sort: Date written (earliest → latest)</option>
+        <option value="date_desc">Sort: Date written (latest → earliest)</option>
+        <option value="title">Sort: Title (A–Z)</option>
+        <option value="category">Sort: Category</option>
+      </select>
+    </div>
+
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <main>
+    <div class="grid" id="list"></div>
+  </main>
+
+  <footer>
+    <p class="note">
+      Date conventions: BCE years are negative. Dates are approximate composition anchors (not manuscript dates).
+    </p>
+  </footer>
+
+  <script src="./bob-data.js"></script>
+  <script src="./bob-app.js"></script>
+</body>
+</html>
